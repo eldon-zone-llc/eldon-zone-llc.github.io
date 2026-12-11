@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#121718">
+<title>Join the Lantern Vault beta</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; }
+  body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 24%, #343028, #121718 65%); color: #fff4e0; text-align: center; }
+  main { padding: 2rem 1rem; }
+  .camera { margin: 0 auto 1.2rem; width: 2.7rem; height: 2.7rem; color: #ffc18d; border: 3px solid; border-radius: .8rem; position: relative; }
+  .camera::before { content: ""; position: absolute; inset: .53rem; border: 3px solid; border-radius: 50%; }
+  .camera::after { content: ""; position: absolute; top: .36rem; right: .36rem; width: .27rem; height: .27rem; border-radius: 50%; background: currentColor; }
+  h1 { margin: 0; font: 500 clamp(2.75rem, 10vw, 5rem)/1.05 Georgia, serif; }
+  .arrows { display: flex; justify-content: center; gap: .8rem; margin: 1.2rem 0 .65rem; color: #ffc18d; font-size: 2rem; }
+  a { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 3.5rem; max-width: 100%; padding: .8rem 1.35rem; border-radius: .75rem; background: #ffce8a; color: #20170c; font-weight: 750; text-decoration: none; }
+  a:hover { background: #ffdfa9; }
+  a:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="camera" aria-hidden="true"></div>
+  <h1>Looking for this?</h1>
+  <div class="arrows" aria-hidden="true"><span>↘</span><span>↓</span><span>↙</span></div>
+  <a href="https://testflight.apple.com/join/h4Ww8xzq">Join Lantern Vault on TestFlight</a>
+</main>
+</body>
+</html>
